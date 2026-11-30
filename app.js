@@ -17,14 +17,14 @@ let appState = {
 // Fallback seed data in case file:// CORS restricts fetch
 const FALLBACK_DATA = {
   "fetch_status": "error",
-  "last_updated": "2026-11-30 04:47:05",
+  "last_updated": "2026-11-30 10:44:54",
   "weekly_report": {
     "title": "[2026 Week 49 Report]",
     "week_number": 49,
     "week_date_range": "2026.11.30 ~ 2026.12.04",
     "weekly_price_title": "[W49 주요품목가격]",
     "date": "2026.11.30",
-    "report_date": "2026.11.30, 04:47",
+    "report_date": "2026.11.30, 10:44",
     "top_gainer": "GDT 전지분유 : $4,081.00 (▲2.77%)",
     "top_loser": "GDT 버터 : $4,205.00 (▼6.62%)",
     "weekly_price_list": [
@@ -36,7 +36,7 @@ const FALLBACK_DATA = {
       "GDT 탈지분유 : $4,187.00 (▲1.90%)",
       "GDT 버터 : $4,205.00 (▼6.62%)",
       "팜유 : $1,067.50 (▲0.78%)",
-      "라우릭 오일 : $1,930.00 (▼1.14%)"
+      "라우릭 오일 : $1,930.00 (▲0.35%)"
     ],
     "other_commodities": [
       "코코아 : $5,191.00 (▲0.10%)",
@@ -47,10 +47,10 @@ const FALLBACK_DATA = {
       "GDT 탈지분유 : $4,187.00 (▲1.90%)",
       "GDT 버터 : $4,205.00 (▼6.62%)",
       "팜유 : $1,067.50 (▲0.78%)",
-      "라우릭 오일 : $1,930.00 (▼1.14%)"
+      "라우릭 오일 : $1,930.00 (▲0.35%)"
     ],
-    "fx_usd": "1,332.98원 (▼10.55원)",
-    "fx_eur": "1,457.00원 (▼16.14원)",
+    "fx_usd": "1,342.98원 (▼0.55원)",
+    "fx_eur": "1,464.70원 (▼8.59원)",
     "news_category": "오늘의 주요 헤드라인",
     "news_title": "GDT 유제품 시세 1.3% 떨어지며 연속 하락세"
   },
@@ -60,7 +60,7 @@ const FALLBACK_DATA = {
     "week_date_range": "2026.11.30 ~ 2026.12.04",
     "weekly_price_title": "[W49 주요품목가격]",
     "date": "2026.11.30",
-    "report_date": "2026.11.30, 04:47",
+    "report_date": "2026.11.30, 10:44",
     "top_gainer": "GDT 전지분유 : $4,081.00 (▲2.77%)",
     "top_loser": "GDT 버터 : $4,205.00 (▼6.62%)",
     "weekly_price_list": [
@@ -72,7 +72,7 @@ const FALLBACK_DATA = {
       "GDT 탈지분유 : $4,187.00 (▲1.90%)",
       "GDT 버터 : $4,205.00 (▼6.62%)",
       "팜유 : $1,067.50 (▲0.78%)",
-      "라우릭 오일 : $1,930.00 (▼1.14%)"
+      "라우릭 오일 : $1,930.00 (▲0.35%)"
     ],
     "other_commodities": [
       "코코아 : $5,191.00 (▲0.10%)",
@@ -83,16 +83,16 @@ const FALLBACK_DATA = {
       "GDT 탈지분유 : $4,187.00 (▲1.90%)",
       "GDT 버터 : $4,205.00 (▼6.62%)",
       "팜유 : $1,067.50 (▲0.78%)",
-      "라우릭 오일 : $1,930.00 (▼1.14%)"
+      "라우릭 오일 : $1,930.00 (▲0.35%)"
     ],
-    "fx_usd": "1,332.98원 (▼10.55원)",
-    "fx_eur": "1,457.00원 (▼16.14원)",
+    "fx_usd": "1,342.98원 (▼0.55원)",
+    "fx_eur": "1,464.70원 (▼8.59원)",
     "news_category": "오늘의 주요 헤드라인",
     "news_title": "GDT 유제품 시세 1.3% 떨어지며 연속 하락세"
   },
-  "lastUpdated": "2026-11-30T04:47:05.811885+09:00",
-  "usdKrwRate": 1332.98,
-  "eurKrwRate": 1457.0,
+  "lastUpdated": "2026-11-30T10:44:54.346942+09:00",
+  "usdKrwRate": 1342.98,
+  "eurKrwRate": 1464.7,
   "marketStatus": "OPEN",
   "items": [
     {
@@ -125,12 +125,12 @@ const FALLBACK_DATA = {
       "high52w": 6675.0,
       "low52w": 2798.0,
       "high24h": 5575.0,
-      "low24h": 5395.0,
+      "low24h": 5397.0,
       "high7d": 5302.0,
       "low7d": 4847.0,
       "high1m": 5456.0,
       "low1m": 4742.0,
-      "volume": 17871,
+      "volume": 17873,
       "sparkline": [
         4847.0,
         5063.0,
@@ -155,7 +155,7 @@ const FALLBACK_DATA = {
             "price": 5180.62
           },
           {
-            "time": "04:46",
+            "time": "10:44",
             "price": 5191.0
           }
         ],
@@ -326,22 +326,22 @@ const FALLBACK_DATA = {
           "date": "11-29 20:58"
         },
         {
-          "title": "Supply Woes Push Cocoa Prices to 3-Week Highs - Yahoo Finance",
-          "source": "Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM2RQR0Q2dGNIMlRCbWJ5ak9Mc2RHdVVIa1YyaHNWWUZXWm8tb2JiTjBadjNLYkVaY3RzZXlFSmd5UGlwU29yX0xjSWZlSlY3NmRFOFFKcG9xZ0x1YWtyMnhRZ3Q4UEVpMnJMU1YwLXB3LXBUU2duaDhhcXh5U3IwRGpJY2tUS0RkMGRHdTgzLUF0cGhnamowRnQ2MndXbWtU?oc=5",
-          "date": "11-28 04:07"
-        },
-        {
-          "title": "Global cocoa production could decline by nearly 10% due to El Niño - УкрАгроКонсалт",
-          "source": "УкрАгроКонсалт",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLTBTeDcxS2J4a2ZWOG1rRWxWMmVPY21CRDVyYmZTSjVRNGpOSXBIdEU3MTZSbG1QTE1DVTNmc2lZTVliX2xmX2VjQ2FUTmRUOFp6TnZtZGxhbUNoNFVuLXlaU1NYbVBLM3gtTm1xdjJ6VWZLZDFCMnVFVW50ZGtWcTFUaHZnTmxJME80R29FNFhudHJ1LVdBZVNfcVpwQmNyTk1V?oc=5",
-          "date": "11-27 16:42"
+          "title": "Cocoa Prices Edge Up to 3-Week Highs on Supply Woes - TradingView",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLVMyNkd3dmU3R0xSdzhadGc5TU9hQ2t2MGNaNHliUWdzV0hlemZtMl85Mm9STUxPWDgyYWNuSFpId011UGQwWGI4c29XaUp5Vi1jTTNVUVA2cUgzOXdwXzJkYTY2ajZPQlhhcDU1LVZFT0dfUHdzWUhETFNOR1dDaGFKTnhUU2VKd1J5R0g1UkhDNTJBOXpsTjk2WEVKMVZEQzJPaVh2T1BOeEdoZmRZ?oc=5",
+          "date": "11-28 02:03"
         },
         {
           "title": "Ghana’s former cocoa giant PBC seeks rescue as $26mn debt stifles operations - Yahoo Finance",
           "source": "Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcGNVUHBKOVdiWnoyUHZ1eUstdnZNVEFObkRjdXowdlVLcHplM2dzRHpHaUpaWDlwdGlNOXItdWVJVG1jUUJZdGpmWXNuQUV1eE9qR1kwU2NtejNUcDc0em1jNWRUNWZYTVVueVpieDZZVEQ4a3paNm9YRmowSGcyMEZiZlRKSVRIeEZGeXprNA?oc=5",
           "date": "11-27 17:06"
+        },
+        {
+          "title": "Cocoa Bean Suppliers & Manufacturers, Export Data & Price Trends | Global Market Overview 2026 - Tridge",
+          "source": "Tridge",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hZzBSeEd4eldpVFo5SWZKdXk1VDR2VzBlalZVU3UtUWRYOUs3dlVBVWJhVUFsVmxsZ0JtNkxqbThtblR1cW85UURuTnA2RzlsVWU5ZWJLQ2RieEctV3c?oc=5",
+          "date": "11-27 17:00"
         }
       ],
       "newsKr": [
@@ -431,7 +431,7 @@ const FALLBACK_DATA = {
             "price": 5844.86
           },
           {
-            "time": "04:46",
+            "time": "10:44",
             "price": 5856.57
           }
         ],
@@ -640,10 +640,10 @@ const FALLBACK_DATA = {
           "date": "11-29 16:45"
         },
         {
-          "title": "오늘(11월 29일) 커피 가격: 국내 가격이 강하게 회복세를 보이며 로부스타 가격이 3% 이상 상승했습니다. - Vietnam.vn",
+          "title": "2026년 11월 27일 오늘, 커피 가격이 급등했습니다. 무슨 일이 일어난 걸까요? 미국이 2,000개가 넘는 태국산 제품에 대해 추가 관세 부과를 면제하는 방안을 제안했기 때문입니다. - Vietnam.vn",
           "source": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWGZ5aXBrUVV0aG1nYWN5bTZpZFBKRV9iX3MwYVFSWmUxcmhvTERHS2xWOFAzb0F5WkhwdnNGem1Qb0M5WjF2Vy1md1Fjd1lwcU9yWU1IekhKNmt1T0xicS1VeXU4dEV0TDdLT1BKenRWY3c4VjlRUnd6Tkh4WUNSWHk4QXJPN1hBcHVDTnJMYlNXS1F0b1prR2hR?oc=5",
-          "date": "11-29 12:34"
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQURUa0tPQTk5dzdrMnp5QUVfN09lUTN3NE9KSmE3RjlaY2U3S09OUkQ1cGRLZDFjOF9mMXJOT3NfUFB0X3BpV0p0WFdfVXZkQll6UXF2cVBsZk1BdkhkUFlycURJNjJMRDNTeGFDTXRQRW85YUhnLVlCMFAxdUlEZl82VVlSZW5rMGNjUEFodDVwd3pwZDFGSUh4MFIwT19SZHBTMnVBNTVxSzBjQ2Zta0RfZ2ZUWWpfUXoyUzJybXZlbGtieU5OeWJ5aDNSMFRaenZ2SUticUF6cHdZU0k4UQ?oc=5",
+          "date": "11-27 20:17"
         }
       ],
       "original_price_lb": 265.65
@@ -832,7 +832,7 @@ const FALLBACK_DATA = {
             "price": 2790.41
           },
           {
-            "time": "04:46",
+            "time": "10:44",
             "price": 2796.0
           }
         ],
@@ -899,16 +899,16 @@ const FALLBACK_DATA = {
           "date": "11-27 17:00"
         },
         {
-          "title": "Coffee Prices Strengthen with the Brazilian Real - TradingView",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXFGMkRneGgyazJ5UThRdVNXNE5QYzFva3Qtbms3RFQxd25YY1VmOWRRX2pzV1ppQ2JkX1ZHY3BYNkRiZ29RdUdTaXF3bmg5MkNFVThaak9RdW0xUjNKY1VrOWNMMUs1cEt2czEwX3c0MXdSd2pwUkUyeWhBRkNrcGhMNkozdVhma1IyZ2RHeFdpNW9aWGZUd1ZtdkpfaTBmS1JDT1dqbXlia2M?oc=5",
-          "date": "11-28 01:42"
-        },
-        {
           "title": "SOFTS-Robusta coffee heads further away from 3-year low; cocoa, sugar also gain - marketscreener.com",
           "source": "marketscreener.com",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLWVsM3FrRVpXYmFBQU9GSFRPMkltMFdla1g5eWsxeVMyQ2NuRTVEYy1iOWxMQUpBZ19FT3ZzdkYzREtyanlzU25pdDFPbkxEdFRXYXhub0RTTi1TejI1U1VpdVVmSnVTQTEwNVhJNElMMncxMDl2ZTFXUWdPNWZPMHlLYVllVTEzOUszSndWY25IZjVBYUtnMTlnOURSTWphYkY5Zkp1NkRTWWNDX1d0V0lrMDJlTjhoc1ZtRDIyR2hzSjZDcTVBVzJR?oc=5",
           "date": "11-27 23:14"
+        },
+        {
+          "title": "Coffee Prices Strengthen with the Brazilian Real - Barchart.com",
+          "source": "Barchart.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWEcwd3pyNWxwTTc0T3ZXalZjV3Jkc2VDQWRUNHUxRV9nczRhaU5IMVpKUERpbHNkYUlRenVyelQxaGF0bGNGMTNRWkMyN1Nxa25Ub0p3UUNITFhNUThnQ2oyLUcyamNma0E4YVZiODB6RFBGZG8taEdlN2pMSFN4MkwwNXVUU09wQXlYUFZPX0d5WGU4bHNJ?oc=5",
+          "date": "11-28 01:42"
         },
         {
           "title": "Coffee prices today, November 28th: ​​Robusta rises for the second consecutive session, approaching the $3,000 mark. - Vietnam.vn",
@@ -919,16 +919,16 @@ const FALLBACK_DATA = {
       ],
       "newsKr": [
         {
-          "title": "커피 가격이 급락세 이후 회복세를 보이고 있다. - Vietnam.vn",
+          "title": "11월 30일 오늘 커피 가격: 국내 가격은 최근 상승세 이후 안정세를 유지하고 있으며, 국제 가격은 변동이 없습니다. - Vietnam.vn",
           "source": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iTmRvcHhfOWdObl9zQUFUZEdvVWo4SzRJNC1fSnhOQjZxMVIzLUVvN2tQbHd4cktwZkpwWjRKS1JVZEx1ZVRuTFNaTVF1R2d0cTl0X3ZyS1hFdHphcUpFS2Z1VlA0Y0poUkw0SGlBVjk0ejJQbEFQbA?oc=5",
-          "date": "11-29 20:03"
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTWktTE9xeXRCQkdFNEFhcHNLdlI0VENaYmE4dktwR0c2WEh3Q09NelNfaEtMeEtXWDh6LVYtQktxNHA5bldLdk9LWHZaXzN0Q1JPMmhGVDdWMmlKdHBkaWl0U2U3UXZCT0Jyd2dVR1hzRGgxOHQ1MWxQZnJUU0lobFBjTG5xVHZXcGFUeUROd1BnVFl1VW41TkRDQU54UG45aEE?oc=5",
+          "date": "11-30 08:30"
         },
         {
-          "title": "2026년 11월 28일 오늘 커피 가격: 국내 가격 급등, 로부스타 톤당 3,000달러 육박. - Vietnam.vn",
+          "title": "2026년 11월 30일 오늘 커피 가격: 주말 반등세가 지속될까요? - Vietnam.vn",
           "source": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLW5Ja25CX2ZmTlRYbzk3c083eHBIQk40aHRUelJSLV9QcGhicDRjSXp3aGN2STRPUUJxU3pEVzZxRmN6cWtKTDNocTNpaF94VngwY1R4bHdIUDdlbVV1MnotVFh6QXRuME9KdTNjN2x6YllEeVY4N2FTSVpTQVIzc2lfX3JQd1dqMFZaVWNUeURkLWdpOHozMVdpRF9pY2xiMXRXQlY5WmZhaEVlR2lv?oc=5",
-          "date": "11-28 15:51"
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOHBmaEpoMnlVZHRONFprTjB2cnZBRHdpNFlWTEJxU24tT2FUbjJZWmlYekdHa3dyNjgwMkZUcWZaQ2NXc2hlWE5sVGVZWjlmYXVTekE5TW1qclJjTVFUZkFwY1luN1pXSmNuX29PVFZBWldRSTk5c2gxMy0wVVBibE84N1dSN0hpSU5EbA?oc=5",
+          "date": "11-30 08:47"
         },
         {
           "title": "오늘 11월 29일 농산물: 주간 급락 후 커피 가격 급등 - Laodong.vn",
@@ -937,10 +937,10 @@ const FALLBACK_DATA = {
           "date": "11-29 16:45"
         },
         {
-          "title": "오늘(11월 29일) 커피 가격: 국내 가격이 강하게 회복세를 보이며 로부스타 가격이 3% 이상 상승했습니다. - Vietnam.vn",
+          "title": "커피 가격이 급락세 이후 회복세를 보이고 있다. - Vietnam.vn",
           "source": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWGZ5aXBrUVV0aG1nYWN5bTZpZFBKRV9iX3MwYVFSWmUxcmhvTERHS2xWOFAzb0F5WkhwdnNGem1Qb0M5WjF2Vy1md1Fjd1lwcU9yWU1IekhKNmt1T0xicS1VeXU4dEV0TDdLT1BKenRWY3c4VjlRUnd6Tkh4WUNSWHk4QXJPN1hBcHVDTnJMYlNXS1F0b1prR2hR?oc=5",
-          "date": "11-29 12:34"
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iTmRvcHhfOWdObl9zQUFUZEdvVWo4SzRJNC1fSnhOQjZxMVIzLUVvN2tQbHd4cktwZkpwWjRKS1JVZEx1ZVRuTFNaTVF1R2d0cTl0X3ZyS1hFdHphcUpFS2Z1VlA0Y0poUkw0SGlBVjk0ejJQbEFQbA?oc=5",
+          "date": "11-29 20:03"
         }
       ]
     },
@@ -1149,16 +1149,28 @@ const FALLBACK_DATA = {
       },
       "newsEn": [
         {
-          "title": "Beyond the index: Making dairy genetics pay with Alta - The Scottish Farmer",
-          "source": "The Scottish Farmer",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaEpPZnhRY3RhOWhDTUszU0wzSHdjSTMyY2RfV01uSkl3M3V1X3NmUEZHX0MxTXhCRWZlTTJOZ1R1dW4xQlRjX0VFajd0SVB4cjNva2h6V2xoVkZ4YUhNMm5OLWNpN29SRWV0c21sNjgxWG5ZQ19VVW5rM2J4d1NPRXRHVjR5Rlk2dExUdHFPaU80bUtfU2JlUzdNYjZvMjNVZThIVExTMTc?oc=5",
-          "date": "11-29 20:45"
+          "title": "Global Dairy Trade 416: Index Holds Flat At 0.0% - https://en.edairynews.com/",
+          "source": "https://en.edairynews.com/",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qR0VmTDFLSFpJLWVwQy1JOUxsanRSZlk2bWhzQ0RvU1ZBNFp2dFpwNXRwTTRua3FUcE9MeFVGTlozU1hqODFkS2dDXzM1dTBGN3Jja1JsUGd6Q2ZpTWc?oc=5",
+          "date": "11-18 00:47"
         },
         {
-          "title": "White Milk Market Forecast to 2035: Demand Accelerates on Population Growth and Dietary Staple Reliance - IndexBox",
-          "source": "IndexBox",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ29vazdINk9DRkZ0RFc4aEpVdlRtcjFLX3NJRmE4X2RXTjQxUkhSSU00ZVh6RWYtbXZPbDNNdXFhaGNPVmM3Sy1XamJxSzVpMmVoblQxOWJiUlNRYUdVYUs3cmFieENiOWV0UGd0VHNsU09jOUNYMkVHNTZrOHo4MHZqLXZWQVNTYUFpcHdkNmFhV0k5NnM4Sko5UFlsVmcwZHcweXdaRGh4QUM4UjlsSnVaTzdNS0txWGZJdFJjTHNNTDVFcXg1QkJGWFM?oc=5",
-          "date": "11-28 14:06"
+          "title": "GDT dairy price index remains unchanged - УкрАгроКонсалт",
+          "source": "УкрАгроКонсалт",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMVZPbkVWcW11NndoVnpXZEY2V01BWjZzVEdIZzBXOGJYb2traTRWRGZOdWJrNFBDZ1g4OENKSThZWEtkTTd1LVBSTGZQWHRLNXBPbjVidnc0ZEZmMXZpRW9uWHRMVkpHaGJHVWljRlphVklZWGs1UGhMamVBRWFWZA?oc=5",
+          "date": "11-18 22:32"
+        },
+        {
+          "title": "GDT index rises 3% as milk powders gain and dairy fats fall - Dairynews.today",
+          "source": "Dairynews.today",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWDNCVTFCUDlWZ3lQU0padFVBYnR4UWxpVmE5enh2d1ctZFlYWFFjem5ITEUtT05CX2JlVWIzQnYwRUFSd0NrWVh0UGxlb05nNFBmQzFWZ2FvUjBUWVowUGJnc3dyYlQ1ZzJvRU1pWGM3dnUyUV94d3NMS1NGWmhJcjU3SXdwYmtwemJYNHZlcGRRX2VWeV9jNDBJbHJCRDR3Q2c?oc=5",
+          "date": "11-04 17:00"
+        },
+        {
+          "title": "Global Dairy Trade remains static - Irish Farmers Journal",
+          "source": "Irish Farmers Journal",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLXgtTXAxRVJKVkJhc1duMG1mNmJOSU1pVl9iUUI1XzdzLUtEN3dQVTRZRHJPWVNNeVo5R3JxVzc4VkduZW1YLThhTUIyY1RoSEJYQmRmOUpYbzN4WWxuUWswV0VkcEhYZjdHS2NSaEp3SnVqM3pybUs4cTJXYkFxdlctMDlGVGM?oc=5",
+          "date": "11-17 17:00"
         }
       ],
       "newsKr": [
@@ -1399,16 +1411,16 @@ const FALLBACK_DATA = {
           "date": "11-28 00:24"
         },
         {
-          "title": "Global dairy-fat surplus puts farmgate milk prices under pressure - Dairynews.today",
-          "source": "Dairynews.today",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOUIxQ3ZINXpncS1IbTRMWXpLNWtLbFlSS3VXV21hcm1EdGRpRTRLWkxNRGRjM3hQNnh3cVY0ZnhYY2JOYldfVGRfZm1TX2gyZ2ROS2RuOWNQa24zZDBrdTd0Wk8zaFFVbmlKZV9TZUZDdnhscFJEWW1EY29QUFJhS0s5TVZmbTFWSkt1VnNXbFcyVWpZaVVXdEFBdmMwUnNzS190a2NVa3Q0eE0?oc=5",
-          "date": "11-27 08:45"
-        },
-        {
           "title": "EU Dairy Prices: Butter and WMP Up 69% YoY, SMP Down 25% - News and Statistics - IndexBox",
           "source": "IndexBox",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWk50TndILVhwR2tNbm8xSG5WRktYY0J4MzNXLWNsbThIWkp1TWxJSk9mWHVBYl9DVmwyaGRvaDQzS195c0czRlUxT0ZFeGFfR2ZFV2hneVE0RW40MjFyanRPa2ZhOV9FR3RkU3RRSEUtMlROd0U2RmxSNWRWb29DWEk1dDRfZlRvaEw0?oc=5",
           "date": "11-28 03:12"
+        },
+        {
+          "title": "Australian Dairy Conference 2027 Heads To Adelaide Under \"Our Dairy Industry. Ours To Shape.\" - https://en.edairynews.com/",
+          "source": "https://en.edairynews.com/",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX2txLTloWXJtdVlncERLM2s0bE0ycDhMdW1lelRwZTFFdjlnUUVQWC1idnp6UXRVNTRiN0VvRTJIZmdPdDc2S0psdjVkeDlOa0poYTM3QTZEblQ1b2YzNS1VejZLWW1Ib2tZbWU4TFFTZ0RXckJwQ1dCVGM1cjdwcUVVYkR4b0FBZl94M18zNEtYYVV5Q1pXYmF1YTF1NnhLQTVfRkZJSTZBYkFnRGt6djdaS1htdWM?oc=5",
+          "date": "11-30 01:39"
         }
       ],
       "newsKr": [
@@ -1881,16 +1893,16 @@ const FALLBACK_DATA = {
       },
       "newsEn": [
         {
+          "title": "Fonterra Appoints Ronald Kumar as Chief Financial Officer - Rural News Group",
+          "source": "Rural News Group",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVlZekpGdDlFUEpOY09meFhUV1BPNU0yakNkbVQwNDNaTTZmSHdWZW8wSkFzaldwY2ZYM2V3ZUFTZGdURlY0bF9GWnRhaVpoemI1djJROVlNX0tCekJGNnZaMWFub1JJSDdHeWNvb3U4N0o4eWl4S2RNWFpMYmZBSmxBUlhyeDRxY0ZMeXVfVnVWT2x5bWx1ejBqWXJIbFhYZ0UxSmt3V3hJY3MxSGJxbTJYUk5YTjh3?oc=5",
+          "date": "11-30 06:26"
+        },
+        {
           "title": "Dairy profitability under pressure for a few months to come - Farmers Guardian",
           "source": "Farmers Guardian",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY2o1V21ac3hPR2pZMVhrWGpFZXh5ZUhjalBsTGhoUkZDR25yb05xd3A1RWZDSTRVTnNqMXpoT3lpY3dMOW5kTllRbTRoelNNclZlb2ZETlVoeDU3LU96aE5YMFU4RHV5eGNabU1RZGFadW9PX3J6aXl3Wk9WTThQeEZCQUpSemc?oc=5",
           "date": "11-28 02:35"
-        },
-        {
-          "title": "Butter Price Poland FCA, 27 Nov 2026: EUR 3.96/kg — CMB News - CMB News",
-          "source": "CMB News",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT2tuV2l1c181enY4NHg4Y2IwcXBnV3FZUlJVbHVsWmd1TmhqbjlWSWV0SjU0VklEQlIyM0dRakR0Y3prOTJDLTV1S0cxTlRYZUtjYkl6TjBUQ2FHU190SVhmN0c3LTV6dy1XRmM1alpDek55bXY0UmFiT1E1dXpvSDdhQk4zUFItUnBLOGNBY3JWc0NPVnc?oc=5",
-          "date": "11-27 16:44"
         },
         {
           "title": "Weekly protein report: Rising New World screwworm cases heighten concerns for US cattle producers - The Cattle Site",
@@ -1899,10 +1911,10 @@ const FALLBACK_DATA = {
           "date": "11-28 00:24"
         },
         {
-          "title": "India’s butter prices rise 54.3% in three years amid milk-fat shortage - Dairynews.today",
-          "source": "Dairynews.today",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPejBCZjhpai1XUWhtc0NWSVdsQ09GZS1hSndERmJtN1YyNzhoeF94alFPVHZBd0ZFMnE0OUpqNTJqS2F0eDEtNDdVYkI4U3ZpMU5sT3hDV2dFX05KTzNCZWp6NnU5Tjl2OEJuWVUwcHBTUjV4dXlJMWxmT3RxYzBQM2NqYnpYTW5JenYzUmM5RVh6MXZULXQtQm5kYTZ6NHpXWUxuLURXQVRrbEVyOVlLUw?oc=5",
-          "date": "11-28 08:28"
+          "title": "Butter Price Poland FCA, 27 Nov 2026: EUR 3.96/kg — CMB News - CMB News",
+          "source": "CMB News",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT2tuV2l1c181enY4NHg4Y2IwcXBnV3FZUlJVbHVsWmd1TmhqbjlWSWV0SjU0VklEQlIyM0dRakR0Y3prOTJDLTV1S0cxTlRYZUtjYkl6TjBUQ2FHU190SVhmN0c3LTV6dy1XRmM1alpDek55bXY0UmFiT1E1dXpvSDdhQk4zUFItUnBLOGNBY3JWc0NPVnc?oc=5",
+          "date": "11-27 16:44"
         }
       ],
       "newsKr": [
@@ -2096,7 +2108,7 @@ const FALLBACK_DATA = {
             "price": 1065.37
           },
           {
-            "time": "04:47",
+            "time": "10:44",
             "price": 1067.5
           }
         ],
@@ -2153,8 +2165,14 @@ const FALLBACK_DATA = {
       },
       "newsEn": [
         {
-          "title": "Indonesia Palm Oil Tenders Stall on Weak Demand and Tight Supply - Bloomberg",
-          "source": "Bloomberg",
+          "title": "Copper Futures (MAR7) Price Trend Today | Quotes & News - Moomoo",
+          "source": "Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNWXd4dGtJMXc1dTNQRmlTM0htQ0VLRFZzNmJDa2wwMVVhYWxIQ1N0dlJhbVZnaENlLVhzNTE3S3gxeHpTZkI5UFNnZE9Qd3VubUhLZFB0VjF2NE1vX3VCVkJxUERoaTRWVGpaR1BHUEJ2dG40RDNuNUxCcUJqdS1UMW5zY19RLUJFNVNMUl9aTEcwbHVPWjhFTkVTRnNSU05yRkk0am5ONXUtbDZzcVBZZVBXM3lsT3RsSUhYLVFUNTRlNnpwSWx3U3N5OWdoeG1icUc2Qjl4WDF2aDJmektJX1BZRU9XM19vY1JwUjQzY2dvcTFMRkRtdVQ5RThQNklxTG05dDMwVHAzTGptTEZKMm1CclZRMk16YkI3dm1HSVRDdEtlY0NTVFln?oc=5",
+          "date": "11-30 03:55"
+        },
+        {
+          "title": "Indonesia Palm Oil Tenders Stall on Weak Demand and Tight Supply - Bloomberg.com",
+          "source": "Bloomberg.com",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaU0tNUNSc2VkNWRHTGpkWF9TZTdpOVA0MXEzVExSeUhWMHlJZzBUXzFxNHQ4T0E5em02eV9oamRPWGl0M0Mwd3RKaTFMRWlQZGlOQ2FUUGE4dVhYOXpMZWR3azBRQ3NucVpKMF9nTU4wSERqWnpGdldZeTdjdENvbDRaRUV1ajVYYUhBalp6Y1VJb3o0UHExSDdHSnpYTy15Z1J0ZnhQNzIyRXJZUC1sR2pRd3ZzUQ?oc=5",
           "date": "11-27 16:36"
         },
@@ -2169,12 +2187,6 @@ const FALLBACK_DATA = {
           "source": "УкрАгроКонсалт",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYTZ3Mko4cXpOdXVHa2J1bTRUbnhpejV5X2pZWFpKQWpFSmU1RGhGaF9ITHhOVVNZT2FRTk54UFd3ZlRJYXByS0dVc01oZ1dKbDRfY0EwUnBiNXZtc2NXLXBxeE5KWmR3RkZGX2NMb3c0cGFyQVR5bC1FbnBuSGNnc3paeUQxSXFXYWhTalZOQjJRMF9EN3RDZkxTMjBTX3VvcFZ3?oc=5",
           "date": "11-27 21:35"
-        },
-        {
-          "title": "Palm Oil Prices Indonesia, 27 Nov 2026: Tenders Frozen — CMB News - CMB News",
-          "source": "CMB News",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTXU2a3QxUGZubTVhdERMaExER3c2S1dqalNYa3B4a2Q4S2xCdXUxcmtlcm5BYUg3N2NKMXcxZlFKcG1kQVNSZnU5T0Z3SWhNNHp6SWxfRzZaZUNUQmcxVkVieGhrUHRjaTNRYlQtV1JIb2hnOW5UeUpNRllVbXFJT3dYWi1FWGNIMkxwSTR4djRseUV6ckE?oc=5",
-          "date": "11-27 19:13"
         }
       ],
       "newsKr": [
@@ -2185,22 +2197,22 @@ const FALLBACK_DATA = {
           "date": "08-24 16:00"
         },
         {
-          "title": "롯데웰푸드, 카카오·팜유 등 원재료 시세 예측 AI 시스템 도입 - 식품음료신문",
-          "source": "식품음료신문",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PbTB1RGhTamttTjRLd1R0ejRJQ2FlVUlQOXpiUndzNExPbUczZEtKOTdDQk11dUFRc1NOd2NIVU9WUHJZeGhMQWJ3SEY0QzNLRHdhTGlSdDZfX2xtYmlsZFNzQzRTaERVcTBmLUtGUQ?oc=5",
-          "date": "09-25 16:00"
+          "title": "밀가루·팜유에 용기까지 뛰었다…식품업계, 가격 인상 '궁여지책' - 뉴시스",
+          "source": "뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zSnQ4UkszR1psQ0tpLVpfTmIzODYwaWx6UGlkbURQRWZBSDYxbnZwNjhZc2t0OHM0aVEwV1JGY29ZdGJoOHJvOUhTSEd2LWM0b3VHZzRTUExxOWpWSzlHLdIBeEFVX3lxTE9ETGFmQXdoenB4TWdidnpVX1pSQmtEd2EzTzdSU0Vydnp3Uy04eG1iWTRaOWtSVEhEU3BHT1M5czRLT2Jab2QwTDNVM2p0dWpDUnVQV3FLQmZtMGJ4eGZxV1Z2WFJpOFRlYjR2bTFUdjlqYlhkTy1ncw?oc=5",
+          "date": "08-19 16:00"
         },
         {
-          "title": "“팜유 시세 궁금해? AI가 알려줘”···식품·외식업계, AI 도입 가속도 - 매일경제",
-          "source": "매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tOEVEUU1qYURMZXI2djZoZmdyUFZzNFhYZHdKT2l1UmtYb183c0x3OE1zTVJpVzhmOERZWDRIbXRnSU5YS2U2ajdPV2I3ZEUyNElDck53?oc=5",
-          "date": "09-28 16:00"
+          "title": "해바라기유도 ‘껑충’…유지류 가격 초비상 [푸드360] - 헤럴드경제",
+          "source": "헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14VjRvazRSVFdoc1RyclRjZWtudlozWm1ESDd4ay14amtHTkllclducHRFYXR5RlVEdVRCbDRZWjJvbExwUlJtbndlVFA0WGZzZk9Ic2V3?oc=5",
+          "date": "08-10 16:00"
         },
         {
-          "title": "날씨·환율·재고량 따져 원재료 시세 예측···롯데웰푸드 ‘AI시스템’ 도입 - 경향신문",
-          "source": "경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9EQS1TVjNlWXlGVGxPdWpucWhKU3dNaXhwWGRxVHlUMDAwMlhvT1p4TWRZODQwWWk2enE3MVJmdVVoS1IxNHNhRERzNDNlTkh0LWtqd2NJWkZYUdIBX0FVX3lxTE5rMGlXcmtraVJlbnFRS0NqZWtnSjVha0pHYkRRVlFZS25ZeU5YSnpLMTBKUDI1bmRCb0hRSE1xRTVjRVNyRm1INGJIdmJ4ZlBkS0s0bjBCd1BGR2JPM04w?oc=5",
-          "date": "09-25 16:00"
+          "title": "밀가루·설탕 가격은 내렸는데…빵·라면은 요지부동, 왜? - 아시아경제",
+          "source": "아시아경제",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uSHk2THJsSi1nZF94YTFSbGIwa2NkNHpBQ0hUSVJ2a0k0dGhSMW1BZjdmQ0xNZ2pXZTA4ZWVXbldZYmF5NDNHbUcxdzBDWFJ1YURPZlFKdG5uZjBnTThTVg?oc=5",
+          "date": "02-25 17:00"
         }
       ]
     },
@@ -2252,153 +2264,153 @@ const FALLBACK_DATA = {
       "history": {
         "7D": [
           {
-            "date": "11-23",
+            "date": "11-24",
             "price": 1930.0
           },
           {
-            "date": "11-24",
+            "date": "11-25",
             "price": 1931.93
           },
           {
-            "date": "11-25",
+            "date": "11-26",
             "price": 1933.86
           },
           {
-            "date": "11-26",
+            "date": "11-27",
             "price": 1935.79
           },
           {
-            "date": "11-27",
+            "date": "11-28",
             "price": 1937.72
           },
           {
-            "date": "11-28",
+            "date": "11-29",
             "price": 1939.65
           },
           {
-            "date": "11-29",
+            "date": "11-30",
             "price": 1941.58
           }
         ],
         "1M": [
           {
-            "date": "10-31",
+            "date": "11-01",
             "price": 1930.0
           },
           {
-            "date": "11-01",
+            "date": "11-02",
             "price": 1930.96
           },
           {
-            "date": "11-02",
+            "date": "11-03",
             "price": 1931.93
           },
           {
-            "date": "11-03",
+            "date": "11-04",
             "price": 1932.9
           },
           {
-            "date": "11-04",
+            "date": "11-05",
             "price": 1933.86
           },
           {
-            "date": "11-05",
+            "date": "11-06",
             "price": 1934.82
           },
           {
-            "date": "11-06",
+            "date": "11-07",
             "price": 1935.79
           },
           {
-            "date": "11-07",
+            "date": "11-08",
             "price": 1936.76
           },
           {
-            "date": "11-08",
+            "date": "11-09",
             "price": 1937.72
           },
           {
-            "date": "11-09",
+            "date": "11-10",
             "price": 1938.68
           },
           {
-            "date": "11-10",
+            "date": "11-11",
             "price": 1939.65
           },
           {
-            "date": "11-11",
+            "date": "11-12",
             "price": 1940.62
           },
           {
-            "date": "11-12",
+            "date": "11-13",
             "price": 1941.58
           },
           {
-            "date": "11-13",
+            "date": "11-14",
             "price": 1942.54
           },
           {
-            "date": "11-14",
+            "date": "11-15",
             "price": 1943.51
           },
           {
-            "date": "11-15",
+            "date": "11-16",
             "price": 1944.48
           },
           {
-            "date": "11-16",
+            "date": "11-17",
             "price": 1945.44
           },
           {
-            "date": "11-17",
+            "date": "11-18",
             "price": 1946.4
           },
           {
-            "date": "11-18",
+            "date": "11-19",
             "price": 1947.37
           },
           {
-            "date": "11-19",
+            "date": "11-20",
             "price": 1948.34
           },
           {
-            "date": "11-20",
+            "date": "11-21",
             "price": 1949.3
           },
           {
-            "date": "11-21",
+            "date": "11-22",
             "price": 1950.26
           },
           {
-            "date": "11-22",
+            "date": "11-23",
             "price": 1951.23
           },
           {
-            "date": "11-23",
+            "date": "11-24",
             "price": 1952.2
           },
           {
-            "date": "11-24",
+            "date": "11-25",
             "price": 1953.16
           },
           {
-            "date": "11-25",
+            "date": "11-26",
             "price": 1954.12
           },
           {
-            "date": "11-26",
+            "date": "11-27",
             "price": 1955.09
           },
           {
-            "date": "11-27",
+            "date": "11-28",
             "price": 1956.06
           },
           {
-            "date": "11-28",
+            "date": "11-29",
             "price": 1957.02
           },
           {
-            "date": "11-29",
+            "date": "11-30",
             "price": 1957.98
           }
         ],
@@ -2470,7 +2482,7 @@ const FALLBACK_DATA = {
             "price": 1926.14
           },
           {
-            "time": "04:47",
+            "time": "10:44",
             "price": 1930.0
           }
         ]
@@ -2552,17 +2564,17 @@ const FALLBACK_DATA = {
           "지정학적 리스크에 따른 글로벌 안전자산 선호 심리"
         ]
       },
-      "price": 1332.98,
-      "change": -10.55,
-      "changePercent": -0.79,
+      "price": 1342.98,
+      "change": -0.55,
+      "changePercent": -0.04,
       "high52w": 1587.7,
       "low52w": 1319.52,
-      "high24h": 1333.9,
-      "low24h": 1332.98,
+      "high24h": 1344.08,
+      "low24h": 1332.58,
       "high7d": 1344.31,
-      "low7d": 1332.98,
+      "low7d": 1334.79,
       "high1m": 1362.7,
-      "low1m": 1324.77,
+      "low1m": 1325.52,
       "volume": 0,
       "sparkline": [
         1334.79,
@@ -2571,7 +2583,7 @@ const FALLBACK_DATA = {
         1342.65,
         1342.97,
         1343.53,
-        1332.98
+        1342.98
       ],
       "history": {
         "7D": [
@@ -2600,23 +2612,11 @@ const FALLBACK_DATA = {
             "price": 1343.53
           },
           {
-            "date": "11-29",
-            "price": 1332.98
+            "date": "11-30",
+            "price": 1342.98
           }
         ],
         "1M": [
-          {
-            "date": "10-27",
-            "price": 1324.77
-          },
-          {
-            "date": "10-28",
-            "price": 1326.81
-          },
-          {
-            "date": "10-29",
-            "price": 1340.34
-          },
           {
             "date": "10-30",
             "price": 1337.98
@@ -2702,26 +2702,26 @@ const FALLBACK_DATA = {
             "price": 1343.53
           },
           {
-            "date": "11-29",
-            "price": 1332.98
+            "date": "11-30",
+            "price": 1342.98
           }
         ],
         "1D": [
           {
             "time": "09:00",
-            "price": 1324.98
+            "price": 1334.92
           },
           {
             "time": "11:00",
-            "price": 1327.65
+            "price": 1337.61
           },
           {
             "time": "13:00",
-            "price": 1330.31
+            "price": 1340.29
           },
           {
-            "time": "04:47",
-            "price": 1332.98
+            "time": "10:44",
+            "price": 1342.98
           }
         ],
         "1Y": [
@@ -2775,7 +2775,7 @@ const FALLBACK_DATA = {
           },
           {
             "date": "2026-11",
-            "price": 1332.98
+            "price": 1342.98
           }
         ]
       },
@@ -2799,36 +2799,36 @@ const FALLBACK_DATA = {
           "date": "11-27 17:21"
         },
         {
-          "title": "Issuing Won Stablecoins Won’t Make Foreign Customers Change Their Payment Currency - KoreaTechDesk",
-          "source": "KoreaTechDesk",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYlFNWmFGYnN4WjUwT0dQVDMxVzFYa25XamZTRFhZeHVxTV80akQ0NlAzckV3b0ZMNUgycEIwVl81enJ4M0hsdWRkTElYR0IwX3EtNml5YTNVWFdOZWtHSDFnb2RvZ0hDSzMzNFRPbUczVXc4WVo0ektoaERnZzJmNFZOZw?oc=5",
-          "date": "11-29 09:33"
+          "title": "Stocks jump to close out an erratic week that was also Wall Street’s best in more than a year - KWKT - FOX 44",
+          "source": "KWKT - FOX 44",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQ040a2kxaXRrVnRVRk5pSDAxTkwxaEg5dkMtek8tOUlvNkUwQzZPY1JtVGwtNGZ1aGdiOEJaVVBYckI0RnExSHRybm5vWkdGYTkzNlBvcm9uQktxaUVid09xU1VoelNSV1hSaElwdlQxLTdaVUQwQ2RNZDM4S1JlaWJxSG5TUzd1b3ZJdnJCV3BLM1duZFFRU29hZThGOGFzVTllcmNrX0lFeG16bkhJWWFfV1g1akEtQ0g4a0haQ29PYk9MeXFSRV9yb2Z5Y0tXOGfSAdcBQVVfeXFMTUxZSmlGV192RmN1d3c5UTg1aDFuRUVEeWVWZV9xeUxWMUp3NHZIWmhHTWtfOHFSaHRXTDBUbmNocWVEYllraE5VS044amYxd29Ua25KQjE3aXl4cnpFQVphUE95QkRNeWdxbkxSNTVNMUE0Wm45bm01eTJfblMzMDZwNVlfM1pwcEoyN2EwUGVsLVc2dmFwWjJoTWd3ZG1WdTR5YVNFRGlpRGtqdjZsNFRIYlJzOFRJUWVka1BBT3Jjcy1XVzdDMkVyTkVTejFZaHR1TlAyMU0?oc=5",
+          "date": "11-28 04:59"
         }
       ],
       "newsKr": [
         {
-          "title": "[주간환율전망] 강달러·AI 불안 누른 '네고'···1330원대, 상단 제약 - 서울파이낸스",
-          "source": "서울파이낸스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGWHpVXzMzX2pmRmgyejJ4UnBFcXR5Y3Q2M0tiblY1X0tkN2k1SklTeVgtc1NoeWdnbGt3Z0ZUZHFLVVZ3NzVJM2FONUdsS1o4djNpVmRJVl9DY0JnalBnMng5RDZBNjFEZXc?oc=5",
-          "date": "11-29 13:00"
-        },
-        {
-          "title": "[환율 전망] 삼성전자 배당에 대한 외국인 역송금 경계 - KB Think",
+          "title": "[환율 전망] 배당은 해피 엔딩? 아직 남은 쿠키 영상 - KB Think",
           "source": "KB Think",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53MGI3VGVWWGIyeGxVSTZZdUlLRXMyQnVJU0RrbWcxNG4ydVpSZG5MVUFmcHhITllDeHFZSGpsTU9tcmgxRWMyOWczZGtDTmpYeW1uVGU4QTRFUmZsOXNhYw?oc=5",
-          "date": "11-27 08:46"
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kMGQxY2UzZDJVU09ZZE4tdk4zLTNVbk52SmZZMkYxTGF6VFVKOWp3c2g3V0Fhd3FNWGV2ZlZtbE9jbHBHVGxkN0JEMmEwZFZmYk5mREpHOWJHWUo3dGtFdQ?oc=5",
+          "date": "11-30 10:21"
         },
         {
-          "title": "[다음주 환율전망] 美 긴축 경계감 지속…원·달러 환율 1340원 전후 공방 예상 - 굿모닝경제",
-          "source": "굿모닝경제",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ob1pTMlRaMi15d0tjbVFrRkgwUUlVTi1HS0YwUmJjUlItNEdfb0Z1R0wtLU1hZ1Fhd2hGZTJCZEp5WUktWHdkc3NfaUZ3RzMwLUVld0hVRE1zRUlGQ2JqRE94NlJYN0pQRGd1aw?oc=5",
-          "date": "11-28 07:00"
+          "title": "[주간환율전망] 수출업체 달러 매도에…상단 1350원 예상 - 자본시장뉴스",
+          "source": "자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrVnB6UWM3SVJtWWlBNDBLUnQ0RGF4cTZ3V2JMRFdoWWUzQ3RZM2FvckRpeWwtZFdfb3BUUkRfb2pvWFJDbFlGbjFPd0VnWHZCNFN1SDk3a1FaZnpGN3R5TWZOeTJ4NjA?oc=5",
+          "date": "11-30 07:30"
         },
         {
-          "title": "국민銀 \"내년 평균 환율 1,320원…상고하저에 1,200원대도\" - 연합인포맥스",
+          "title": "[달러-원 POLL] 박스에 갇힌 환율…12월 저점 1,311원·고점 1,365원 - 연합인포맥스",
           "source": "연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xSHRfLW9tNFdIUnAtNkRLMXJ5bWt4Q1VVSktQdW5wMWMtRmFMSTlKVGdETEh3ZVNuNFZfcGVreUlNY21oU2NLMXVRbFc5cVZic2ZUSUpXN0owQ0FCVGZJQmhHdnVsT2M2M2dycjY4Unc?oc=5",
-          "date": "11-28 13:56"
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aenctVTJybVliWHE3ejVXQ0tKeFlidUhhM1g0X21kUXBQdjJZcjV1NWJrMnBxazhreXJNZUtzd2xzZUhfN0R4NFp6VFdaeTlDem5ldHJRR0RBRnZTXzdSLXRtd21NYmItb3Nzb2dlbkw?oc=5",
+          "date": "11-30 10:00"
+        },
+        {
+          "title": "AI 투심 회복에 수출업체 네고까지⋯\"1330원 안팎서 등락\" [환율전망] - 이투데이",
+          "source": "이투데이",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sbXQyMUFmOW1FLXJEdDk1TnoyVDJJbUdtQU1EN1BMOWw5Y1NHNUxZMzNCWTVSdFRnVTFCS1NGRUN5ZW5BQ3RJX1BMbElUYzA3dTVZYg?oc=5",
+          "date": "11-30 07:32"
         }
       ]
     },
@@ -2856,33 +2856,29 @@ const FALLBACK_DATA = {
           "달러화 강세/약세에 따른 EUR/USD 역방향 변동"
         ]
       },
-      "price": 1457.0,
-      "change": -16.14,
-      "changePercent": -1.1,
+      "price": 1464.7,
+      "change": -8.59,
+      "changePercent": -0.58,
       "high52w": 1807.42,
       "low52w": 1417.52,
-      "high24h": 1476.2,
-      "low24h": 1456.5,
-      "high7d": 1473.14,
-      "low7d": 1457.0,
+      "high24h": 1465.1,
+      "low24h": 1456.6,
+      "high7d": 1473.29,
+      "low7d": 1461.37,
       "high1m": 1522.67,
-      "low1m": 1457.0,
+      "low1m": 1459.53,
       "volume": 0,
       "sparkline": [
-        1459.53,
         1462.41,
         1472.51,
         1461.37,
         1471.06,
         1473.14,
-        1457.0
+        1473.29,
+        1464.7
       ],
       "history": {
         "7D": [
-          {
-            "date": "11-19",
-            "price": 1459.53
-          },
           {
             "date": "11-20",
             "price": 1462.41
@@ -2905,22 +2901,14 @@ const FALLBACK_DATA = {
           },
           {
             "date": "11-27",
-            "price": 1457.0
+            "price": 1473.29
+          },
+          {
+            "date": "11-30",
+            "price": 1464.7
           }
         ],
         "1M": [
-          {
-            "date": "10-27",
-            "price": 1478.76
-          },
-          {
-            "date": "10-28",
-            "price": 1474.64
-          },
-          {
-            "date": "10-29",
-            "price": 1494.46
-          },
           {
             "date": "10-30",
             "price": 1495.9
@@ -3003,25 +2991,29 @@ const FALLBACK_DATA = {
           },
           {
             "date": "11-27",
-            "price": 1457.0
+            "price": 1473.29
+          },
+          {
+            "date": "11-30",
+            "price": 1464.7
           }
         ],
         "1D": [
           {
             "time": "09:00",
-            "price": 1448.26
+            "price": 1455.91
           },
           {
             "time": "11:00",
-            "price": 1451.17
+            "price": 1458.84
           },
           {
             "time": "13:00",
-            "price": 1454.09
+            "price": 1461.77
           },
           {
-            "time": "04:47",
-            "price": 1457.0
+            "time": "10:44",
+            "price": 1464.7
           }
         ],
         "1Y": [
@@ -3075,7 +3067,7 @@ const FALLBACK_DATA = {
           },
           {
             "date": "2026-11",
-            "price": 1457.0
+            "price": 1464.7
           }
         ]
       },
@@ -3087,22 +3079,22 @@ const FALLBACK_DATA = {
           "date": "11-28 14:47"
         },
         {
+          "title": "Nepal Rastra Bank Sets Foreign Currency Exchange Rates - Ratopati",
+          "source": "Ratopati",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeVI4Mko3NW9zdFBsYTBjUGZtQmJYbnhRSlNoUE5kc3AzRG1HaWFia29OQXg5VVJaa3NyRTJtRUdlOW9YMmhNdi0xcXJrSFhRd3kwMjF5a1Zha0J5ZkdLNHNUbHo5N0ItaVJkMUUzeDhfVzhVeFpfeU9oVGQ3dEh0ZjhBMkE?oc=5",
+          "date": "11-30 09:00"
+        },
+        {
           "title": "Euro: Can the recovery extend to a 1.11 retest against the US Dollar? – Scotiabank - www.tmgm.com",
           "source": "www.tmgm.com",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYTBlUk8xbjhicm5QX0N5ck5pOUZ6Rm8zWEppREt1TVA2cWRLaWZqTGdhSU43a0huVFB6Mnl3cGtEOVlQUUxMUENMVlBxbUZ6ajZwRHJvYjhxaEUzd3dlQkdIWklESUxzd1FSSXBvMjZjREZEVU10MUFUdFV3c094MXFjZ2hWZm1NRnNrT0lWTWFmUEFpRHRfOTk5UFdaUUlQMWlBZWNBdnZVUDA5T05RQUNjSmx6WXVRMS1uOVpOSU1rOFlf?oc=5",
           "date": "11-28 01:35"
         },
         {
-          "title": "GoTyme Bank expands Send Money Abroad service to 20 currencies - Mindanao Times",
-          "source": "Mindanao Times",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ0RTOGQwd2w5cC1QcFBVelhvRENEVUdIRHpPOXdSMWlQVUotVjFqM21ncFkyalU3bUcwWlVsdE80ZEFBVERPZDBzSFFXa3Y2eEVLdk5NWk0yRGszanJHSThlZGJXREVPT3R0ZGs5dkxla1RQSm9PUHBmUkR6QmM0NHZreHVrQ1pmY2VHT1YxTHFrWngtSDJGcFRCMjE?oc=5",
-          "date": "11-29 11:00"
-        },
-        {
-          "title": "Nepal Rastra Bank Sets Today's Exchange Rates - Ratopati",
-          "source": "Ratopati",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS052Nm96cmNDTXVtank5M185R0hrUm5qNVlCMllmVnRqbUJ4WGp6dFgzRHh0Yy1Od3lfUmdfMkY2YnJZU0hSN3NXTEFEamhQYnVMb2VUODhMZFFfS0twaHAtYjFqNU15Rk5sei1jUzIxbmpGOXRmV0l3N01jckk4eGx2akpiRWtBZzhJNQ?oc=5",
-          "date": "11-29 08:11"
+          "title": "Iran releases currency exchange rates for November 28 - Trend News Agency",
+          "source": "Trend News Agency",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lMlhaMlZtS3ZCUUItZjdaUWJiUEdBd1pJTWNSUHU4Ym01QlkydDVUQjFfSGV0eDF1bjZCaGRscFotSXJ2Ykhaa2lnOUdhMEE?oc=5",
+          "date": "11-28 14:35"
         }
       ],
       "newsKr": [
